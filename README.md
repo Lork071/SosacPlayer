@@ -1,5 +1,5 @@
-# SosacPlayer Releases
+# SosacPlayer
 
-Official compiled releases (Windows Installer & Android APK) for SosacPlayer.
+Cross-platform media player application for sosac.tv (Windows & Android).
 
-Source code: https://github.com/Lork071/SosacPlayer-code
+For downloads, changelog, and more information, see [Releases](https://github.com/Lork071/SosacPlayer/releases).
